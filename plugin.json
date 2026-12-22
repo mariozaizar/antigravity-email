@@ -1,0 +1,18 @@
+{
+  "name": "email-toolkit",
+  "displayName": "Email Toolkit",
+  "version": "0.0.1",
+  "description": "RFC 5322, MIME, and MBOX email toolkit for Google Antigravity: structured email parsing, delivery hop reports, PII anonymization, MIME decoding, safe attachment extraction, and sanitized previews.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Parse this .eml file and summarize its headers, MIME structure, and attachments",
+    "Generate a delivery hop report with delays and TLS details for this email",
+    "Anonymize all personal email addresses and display names in this .eml file"
+  ],
+  "author": {
+    "name": "Mario Zaizar",
+    "url": "https://about.me/mariozaizar"
+  },
+  "homepage": "https://github.com/mariozaizar/antigravity-email",
+  "repository": "https://github.com/mariozaizar/antigravity-email"
+}
