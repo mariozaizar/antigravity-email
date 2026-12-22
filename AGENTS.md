@@ -11,11 +11,12 @@ The runtime MCP server lives in its own standalone repository:
 
 ### Key Components
 
-- `plugin.json`: Antigravity plugin manifest (`name: "email-toolkit"`, `displayName: "Email Toolkit"`, `logo`, `suggestedPrompts`). Keep top-level keys strictly within the Antigravity `plugin.json` schema.
-- `assets/logo.svg`: Square, theme-friendly vector logo.
+- `plugin.json`: Antigravity plugin manifest (`name: "email"`, `displayName: "Email"`, `logo`, `suggestedPrompts`). Keep top-level keys strictly within the Antigravity `plugin.json` schema.
+- `images/icon.png`: Square Email Toolkit plugin icon.
 - `mcp_config.json` & `scripts/run-mcp.mjs`: Zero-dependency MCP stdio launcher (checks `EMAIL_MCP_SERVER_PATH`, `PATH`, then SHA-256-verified GitHub Release cache).
 - `skills/email-analysis/SKILL.md`: Progressive-disclosure agent skill for structured email analysis.
 - `rules/AGENTS.md`: Plain Markdown plugin rules (no frontmatter).
+- `docs/`: Zero-dependency GitHub Pages promotional landing page (`https://mariozaizar.github.io/antigravity-email/`).
 
 ### Technical Constraints & Verification
 
