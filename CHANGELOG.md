@@ -7,6 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.2] - 2026-12-21
+
+### Added
+
+- **Local Development Link Helper (`scripts/link_antigravity.sh`)**: Added a shell script to link, check status (`--status`), and unlink (`--unlink`) a local checkout into `~/.gemini/config/plugins/email`.
+- **GitHub Pages Site (`docs/`)**: Added a zero-dependency promotional landing page (`https://mariozaizar.github.io/antigravity-email/`) with light/dark theme toggle, plugin/MCP capabilities overview, 8-card feature grid, and ecosystem section.
+- **Social Preview Banner (`.github/social.png`)**: Added a `1280×640` Gmail Red social banner matching `email-language-server` (also wired into `README.md` and `docs/images/social.png`).
+
+### Changed
+
+- Renamed plugin identity and MCP server from `email-toolkit` / **Email Toolkit** to `email` / **Email** across `plugin.json`, `mcp_config.json`, skills, rules, and documentation.
+- Replaced `assets/logo.svg` with `images/icon.png` matching the sister Email repositories.
+- Updated `plugin.json` `homepage` and `README.md` website link to point to `https://mariozaizar.github.io/antigravity-email/`.
+
 ## [0.0.1] - 2026-12-21
 
 ### Added
@@ -17,5 +31,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - `skills/email-analysis/SKILL.md` progressive-disclosure skill and `rules/AGENTS.md` plugin rules.
   - Project documentation, policies, and automated GitHub release workflow.
 
-[Unreleased]: https://github.com/mariozaizar/antigravity-email/compare/v0.0.1...HEAD
+[Unreleased]: https://github.com/mariozaizar/antigravity-email/compare/v0.0.2...HEAD
+[0.0.2]: https://github.com/mariozaizar/antigravity-email/compare/v0.0.1...v0.0.2
 [0.0.1]: https://github.com/mariozaizar/antigravity-email/releases/tag/v0.0.1

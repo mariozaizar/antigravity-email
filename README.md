@@ -1,6 +1,8 @@
 # antigravity-email
 
-An **Email Toolkit** plugin for [Google Antigravity](https://antigravity.google/docs/marketplace/) providing RFC 5322, MIME, and MBOX email intelligence via MCP tools, progressive-disclosure agent skills, and always-on safety rules, created with ❤ by [@mariozaizar](https://about.me/mariozaizar) in California, US.
+An **Email** plugin for [Google Antigravity](https://antigravity.google/docs/marketplace/) providing RFC 5322, MIME, and MBOX email intelligence via MCP tools, progressive-disclosure agent skills, and always-on safety rules, created with ❤ by [@mariozaizar](https://www.mariozaizar.com/) in California, US.
+
+![antigravity-email preview](.github/social.png)
 
 ## Features
 
@@ -12,9 +14,9 @@ An **Email Toolkit** plugin for [Google Antigravity](https://antigravity.google/
 ## Architecture
 
 ```text
-antigravity-email  (this repository — thin Google Antigravity plugin)
+antigravity-email  (this repository: thin Google Antigravity plugin)
   ├── plugin.json
-  ├── assets/logo.svg
+  ├── images/icon.png
   ├── mcp_config.json ──▶ scripts/run-mcp.mjs ──▶ email-mcp-server.cjs
   ├── skills/email-analysis/SKILL.md
   └── rules/AGENTS.md
@@ -24,10 +26,11 @@ All runtime parsing, decoding, sanitization, and anonymization live in the zero-
 
 ## Installation
 
-See **[INSTALL.md](INSTALL.md)** for Antigravity Agent Marketplace installation, local config installation (`~/.gemini/config/plugins/email-toolkit`), and local development overrides (`EMAIL_MCP_SERVER_PATH`).
+See **[INSTALL.md](INSTALL.md)** for Antigravity Agent Marketplace installation, local config installation (`~/.gemini/config/plugins/email`), and local development overrides (`EMAIL_MCP_SERVER_PATH`).
 
 ## References
 
+- **Website**: [mariozaizar.github.io/antigravity-email](https://mariozaizar.github.io/antigravity-email/)
 - **Documentation**:
   - [INSTALL.md](INSTALL.md)
   - [CHANGELOG.md](CHANGELOG.md)
@@ -40,7 +43,7 @@ See **[INSTALL.md](INSTALL.md)** for Antigravity Agent Marketplace installation,
 - **Sibling Packages**:
   - [email-language-server](https://github.com/mariozaizar/email-language-server) *(Shared zero-dependency LSP & MCP runtime)*
   - [grok-email](https://github.com/mariozaizar/grok-email) *(Grok Build & Cursor agent plugin)*
-  - [vscode-email](https://github.com/mariozaizar/vscode-email) *(Visual Studio Code & Open VSX — syntax highlighting & preview UI)*
+  - [vscode-email](https://github.com/mariozaizar/vscode-email) *(Visual Studio Code & Open VSX: syntax highlighting & preview UI)*
   - [zed-email](https://github.com/mariozaizar/zed-email) *(Zed)*
   - [tree-sitter-email](https://github.com/mariozaizar/tree-sitter-email) *(Tree-sitter grammar & Wasm scanner)*
   - [email.sublime-syntax](https://github.com/mariozaizar/email.sublime-syntax) *(Sublime Text 4 & bat)*

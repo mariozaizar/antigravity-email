@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "email-toolkit": {
+    "email": {
       "command": "node",
       "args": ["${PLUGIN_ROOT}/scripts/run-mcp.mjs"]
     }
