@@ -1,7 +1,7 @@
 {
   "name": "email",
   "displayName": "Email",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "RFC 5322, MIME, and MBOX email support for Google Antigravity: structured email parsing, delivery hop reports, PII anonymization, MIME decoding, safe attachment extraction, and sanitized previews.",
   "logo": "images/icon.png",
   "suggestedPrompts": [
